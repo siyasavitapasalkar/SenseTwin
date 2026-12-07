@@ -218,10 +218,6 @@ The IR sensor's `0`/`1` interpretation depends on the physical orientation and m
 
 The architecture could be adapted to a jewellery box or portable locker for monitoring lid state, movement, magnetic changes and storage conditions. This is a proposed application; the current repository documents the toolbox prototype. Potential future additions include authenticated access, tamper-resistant enclosure design, low-power battery operation, secure wireless communication, remote notifications, GPS (where practical), and testing with a purpose-built enclosure.
 
-## Contributors
-
-Add the project contributors' GitHub usernames here before publishing.
-
 ## Acknowledgements
 
 Developed as an academic Internet of Things project.
