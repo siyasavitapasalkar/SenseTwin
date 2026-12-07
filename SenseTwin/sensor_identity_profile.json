@@ -1,0 +1,273 @@
+{
+    "profile_id": "toolbox_01_sensor_identity",
+    "device_id": "toolbox_01",
+    "generated_at": "2026-11-18T22:36:24",
+    "experimental_record_count": 484,
+    "profile_type": "Experimental behavioural identity",
+    "sensors": {
+        "MPU": {
+            "sensor_name": "MPU-compatible inertial sensor",
+            "reported_who_am_i": 112,
+            "stationary_baseline": {
+                "accel_x_g": {
+                    "count": 47,
+                    "mean": -0.1081,
+                    "median": -0.107,
+                    "std_dev": 0.0022,
+                    "minimum": -0.113,
+                    "maximum": -0.104
+                },
+                "accel_y_g": {
+                    "count": 47,
+                    "mean": -0.0064,
+                    "median": -0.006,
+                    "std_dev": 0.0022,
+                    "minimum": -0.011,
+                    "maximum": -0.002
+                },
+                "accel_z_g": {
+                    "count": 47,
+                    "mean": -1.0086,
+                    "median": -1.01,
+                    "std_dev": 0.0048,
+                    "minimum": -1.018,
+                    "maximum": -0.992
+                },
+                "gyro_x_dps": {
+                    "count": 47,
+                    "mean": 3.8723,
+                    "median": 3.87,
+                    "std_dev": 0.167,
+                    "minimum": 3.443,
+                    "maximum": 4.313
+                },
+                "gyro_y_dps": {
+                    "count": 47,
+                    "mean": -0.6041,
+                    "median": -0.573,
+                    "std_dev": 0.1347,
+                    "minimum": -1.176,
+                    "maximum": -0.389
+                },
+                "gyro_z_dps": {
+                    "count": 47,
+                    "mean": -1.8016,
+                    "median": -1.809,
+                    "std_dev": 0.0986,
+                    "minimum": -1.985,
+                    "maximum": -1.542
+                }
+            },
+            "orientation_response": {
+                "accel_x_g": {
+                    "count": 80,
+                    "mean": -0.064,
+                    "median": -0.07,
+                    "std_dev": 0.2915,
+                    "minimum": -0.601,
+                    "maximum": 0.581
+                },
+                "accel_y_g": {
+                    "count": 80,
+                    "mean": 0.0554,
+                    "median": 0.0145,
+                    "std_dev": 0.1078,
+                    "minimum": -0.018,
+                    "maximum": 0.351
+                },
+                "accel_z_g": {
+                    "count": 80,
+                    "mean": -0.9552,
+                    "median": -1.005,
+                    "std_dev": 0.0761,
+                    "minimum": -1.02,
+                    "maximum": -0.81
+                }
+            },
+            "rotation_response": {
+                "gyro_x_dps": {
+                    "count": 84,
+                    "mean": 3.6619,
+                    "median": 3.802,
+                    "std_dev": 8.1024,
+                    "minimum": -27.977,
+                    "maximum": 28.824
+                },
+                "gyro_y_dps": {
+                    "count": 84,
+                    "mean": 0.101,
+                    "median": -0.523,
+                    "std_dev": 12.196,
+                    "minimum": -41.595,
+                    "maximum": 63.939
+                },
+                "gyro_z_dps": {
+                    "count": 84,
+                    "mean": -2.8619,
+                    "median": -1.859,
+                    "std_dev": 14.4837,
+                    "minimum": -51.191,
+                    "maximum": 65.275
+                }
+            },
+            "sensor_health": {
+                "total_readings": 211,
+                "valid_readings": 211,
+                "invalid_readings": 0,
+                "validity_percentage": 100.0
+            },
+            "profile_source": [
+                "mpu_stationary_baseline.csv",
+                "mpu_orientation_calibration.csv",
+                "mpu_rotation_calibration.csv"
+            ]
+        },
+        "HALL": {
+            "sensor_name": "Hall-effect magnetic sensor",
+            "unmanipulated_reference": {
+                "count": 47,
+                "mean": 1892.2553,
+                "median": 1891.0,
+                "std_dev": 8.5934,
+                "minimum": 1875.0,
+                "maximum": 1939.0
+            },
+            "overall_analog_response": {
+                "count": 273,
+                "mean": 2115.1941,
+                "median": 1967.0,
+                "std_dev": 330.4254,
+                "minimum": 1860.0,
+                "maximum": 3156.0
+            },
+            "digital_output_distribution": {
+                "output_0_count": 137,
+                "output_1_count": 136
+            },
+            "calibration_experiments": {
+                "magnetic_response": {
+                    "count": 59,
+                    "mean": 2211.5424,
+                    "median": 2047.0,
+                    "std_dev": 330.0756,
+                    "minimum": 1910.0,
+                    "maximum": 3141.0
+                },
+                "distance_response": {
+                    "count": 72,
+                    "mean": 2179.9861,
+                    "median": 2012.0,
+                    "std_dev": 385.5646,
+                    "minimum": 1934.0,
+                    "maximum": 3156.0
+                },
+                "flipped_orientation_response": {
+                    "count": 71,
+                    "mean": 1958.8028,
+                    "median": 1927.0,
+                    "std_dev": 80.0194,
+                    "minimum": 1860.0,
+                    "maximum": 2114.0
+                },
+                "repeatability_response": {
+                    "count": 71,
+                    "mean": 2125.8169,
+                    "median": 1958.0,
+                    "std_dev": 373.7942,
+                    "minimum": 1914.0,
+                    "maximum": 3156.0
+                }
+            },
+            "sensor_health": {
+                "total_readings": 273,
+                "valid_readings": 273,
+                "invalid_readings": 0,
+                "validity_percentage": 100.0
+            },
+            "profile_source": [
+                "hall_calibration_test.csv",
+                "hall_distance_calibration_test_01.csv",
+                "hall_original_orientation_flipped.csv",
+                "hall_original_orientation_repeat_01.csv"
+            ]
+        },
+        "DHT22": {
+            "sensor_name": "DHT22 temperature and humidity sensor",
+            "temperature_profile": {
+                "count": 484,
+                "mean": 26.6752,
+                "median": 26.9,
+                "std_dev": 0.733,
+                "minimum": 25.1,
+                "maximum": 27.9
+            },
+            "humidity_profile": {
+                "count": 484,
+                "mean": 44.8558,
+                "median": 44.4,
+                "std_dev": 3.5368,
+                "minimum": 40.4,
+                "maximum": 56.7
+            },
+            "sensor_health": {
+                "total_readings": 484,
+                "valid_readings": 484,
+                "invalid_readings": 0,
+                "validity_percentage": 100.0
+            },
+            "profile_note": "Observational profile from mixed experiments; not a dedicated environmental calibration."
+        },
+        "IR": {
+            "sensor_name": "Digital infrared obstacle / proximity sensor",
+            "gpio_pin": 26,
+            "output_type": "digital",
+            "active_level": 0,
+            "inactive_level": 1,
+            "logic_test": {
+                "active_level_meaning": "OBJECT_DETECTED",
+                "inactive_level_meaning": "NO_OBJECT_DETECTED",
+                "test_source": "User-confirmed standalone GPIO26 test",
+                "status": "LOGIC_VERIFIED"
+            },
+            "lid_mapping": {
+                "object_detected": "CLOSED",
+                "no_object_detected": "OPEN",
+                "assumption": "IR beam sees a target when the toolbox lid is physically closed"
+            },
+            "observed_output_distribution": {
+                "output_0_count": 57,
+                "output_1_count": 179
+            },
+            "observed_output_levels": [
+                0,
+                1
+            ],
+            "observed_output_statistics": {
+                "count": 236,
+                "mean": 0.7585,
+                "median": 1.0,
+                "std_dev": 0.4289,
+                "minimum": 0.0,
+                "maximum": 1.0
+            },
+            "sensor_health": {
+                "total_readings": 236,
+                "valid_readings": 236,
+                "invalid_readings": 0,
+                "validity_percentage": 100.0
+            },
+            "profile_source": "toolbox_sensor_data_IR.csv",
+            "profile_status": "OBSERVED_LIVE_REFERENCE_NOT_PHYSICAL_CALIBRATION",
+            "profile_note": "Reference distribution calculated from the supplied 10-minute ESP32 receiver recording. This records observed binary output behaviour; it does not establish physical lid alignment or permanent calibration."
+        }
+    },
+    "limitations": [
+        "Profiles describe observed experimental behaviour.",
+        "They do not provide cryptographic sensor authentication.",
+        "Hall reference depends on magnet placement and orientation.",
+        "DHT22 data was collected during mixed experiments.",
+        "IR output distribution is based on a 10-minute live receiver recording; physical lid alignment and repeatability still require validation.",
+        "Further validation is required for permanent thresholds.",
+        "Sensor health percentages use sensor-specific reading validation and do not prove sensor authenticity."
+    ]
+}

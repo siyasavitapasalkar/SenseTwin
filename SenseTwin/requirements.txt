@@ -1,0 +1,5 @@
+pyserial
+pandas
+streamlit
+plotly
+streamlit-autorefresh

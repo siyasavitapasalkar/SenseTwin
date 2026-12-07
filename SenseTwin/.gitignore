@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local/runtime data generated while the system is running
+live_data.csv
+event_log.csv
+current_state.json
+trust_scores.json
+correlation_state.json
+correlation_events.csv
+*.tmp
+
+# Local machine / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
